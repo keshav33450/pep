@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> BMI Calculator</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gradient-to-br from-red-900 via-red-600 to-red-400 min-h-screen flex items-center justify-center">
+
+    <div class="bg-white/10 backdrop-blur-xl border border-white/20 p-8 rounded-3xl shadow-2xl w-96 text-center text-white">
+
+        <h1 class="text-3xl font-bold mb-6 tracking-wide text-red-200"> BMI</h1>
+
+        <input type="number" id="weight" placeholder="Weight (kg)"
+            class="w-full p-3 mb-4 rounded-xl bg-red-100/20 placeholder-red-200 focus:ring-2 focus:ring-red-300 outline-none">
+
+        <input type="number" id="height" placeholder="Height (m)"
+            class="w-full p-3 mb-6 rounded-xl bg-red-100/20 placeholder-red-200 focus:ring-2 focus:ring-red-300 outline-none">
+
+        <button onclick="calculateBMI()"
+            class="w-full py-3 rounded-xl bg-red-500 hover:bg-red-600 transition font-semibold shadow-lg">
+            Calculate
+        </button>
+
+        <p id="result" class="mt-6 text-lg font-semibold"></p>
+        <p id="category" class="mt-2 text-sm"></p>
+
+    </div>
+
+    <script>
+        function calculateBMI() {
+            const w = parseFloat(document.getElementById("weight").value);
+            const h = parseFloat(document.getElementById("height").value);
+
+            const result = document.getElementById("result");
+            const category = document.getElementById("category");
+
+            if (!w || !h || h <= 0) {
+                result.textContent = "Enter valid values!";
+                category.textContent = "";
+                return;
+            }
+
+            const bmi = w / (h * h);
+            result.textContent = "BMI: " + bmi.toFixed(2);
+
+            if (bmi < 18.5) category.textContent = "Underweight";
+            else if (bmi < 24.9) category.textContent = "Normal";
+            else if (bmi < 29.9) category.textContent = "Overweight";
+            else category.textContent = "Obese";
+        }
+    </script>
+
+</body>
+</html>

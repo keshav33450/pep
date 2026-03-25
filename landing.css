@@ -1,0 +1,41 @@
+header{
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+nav {
+    background-color: white;
+    padding: 10px;
+    text-decoration: none;
+}
+nav a {
+    color: black;
+    padding: 10px;
+    text-decoration: none;
+}
+section {
+    background-color:grey;
+    padding: 20px;
+}
+section h2 {
+    margin-bottom: 20px;
+}
+article {
+    background-color:white;
+    color: black;
+    padding: 20px;
+}
+footer {
+    background-color: black;
+    color: white;
+    padding: 15px;
+}
+section img{
+    padding: 10px;;
+}
+section h4{
+    padding-left: 10px;
+}
+nav a:hover {
+    background-color: #ddd;
+}

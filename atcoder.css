@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+}
+
+header {
+  background-color: #0b1a33;
+  color: white;
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+}
+
+.box {
+  background: linear-gradient(45deg, #3b82f6, #14b8a6);
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.nav a {
+  color: #9aa4b2;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: white;
+}
+
+.active {
+  color: white;
+  border-bottom: 2px solid #3b82f6;
+}
+
+.right {
+  display: flex;
+  gap: 10px;
+}
+
+.pill {
+  background-color: #1e293b;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.banner {
+  background: linear-gradient(to right, #2563eb, #14b8a6);
+  color: white;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.banner h2 {
+  margin: 5px 0;
+  font-size: 18px;
+}
+
+.banner span {
+  font-size: 13px;
+}
+
+.banner button {
+  background: white;
+  color: #2563eb;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+}
+
+.head {
+  background: #e6eef7;
+  padding: 10px;
+  font-weight: bold;
+  border-bottom: 1px solid #ccc;
+}
+
+.body {
+  padding: 10px;
+}
+
+h4 {
+  margin: 10px 0 5px;
+  font-size: 14px;
+}
+
+.side p {
+  padding: 4px 0;
+  color: #2563eb;
+  cursor: pointer;
+}
+
+.side p:hover {
+  text-decoration: underline;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 5px;
+}
+
+th {
+  background: #f0f0f0;
+  text-align: left;
+  font-size: 13px;
+  padding: 6px;
+  border: 1px solid #ddd;
+}
+
+td {
+  font-size: 13px;
+  padding: 6px;
+  border: 1px solid #ddd;
+}
+
+tr:hover {
+  background: #f5f9ff;
+}
+
+.content .card {
+  margin-bottom: 20px;
+}
+
+.body p {
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.body p:hover {
+  color: #2563eb;
+}

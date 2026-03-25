@@ -1,0 +1,83 @@
+.container{
+    width: 200px;
+    height: 500px;
+    background-color: black;
+    margin:auto;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+@keyframes redglow {
+    0%, 33% {
+        opacity: 1;
+        box-shadow: 0 0 25px 8px red;
+    }
+    34%, 100% {
+        opacity: 0.3;
+        box-shadow: none;
+    }
+}
+
+@keyframes yellowglow {
+    0%, 33% {
+        opacity: 0.3;
+        box-shadow: none;
+    }
+    34%, 66% {
+        opacity: 1;
+        box-shadow: 0 0 25px 8px yellow;
+    }
+    67%, 100% {
+        opacity: 0.3;
+        box-shadow: none;
+    }
+}
+
+@keyframes greenglow {
+    0%, 66% {
+        opacity: 0.3;
+        box-shadow: none;
+    }
+    67%, 100% {
+        opacity: 1;
+        box-shadow: 0 0 25px 8px lime;
+    }
+}
+.red{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    border-radius: 50%;
+    animation: redglow 2s infinite alternate;
+}
+.green{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+     border-radius: 50%;
+     animation: greenglow 2s infinite alternate;
+}
+   
+.yellow{
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    border-radius: 50%;
+     animation: yellowglow 2s infinite alternate;}
+    body{
+        padding: 100ppx}
+.stick{
+    width: 15px;
+    height: 70px;
+    background-color: black;
+    margin: auto;
+}
+.box{
+    width: 100px;
+    height: 50px;
+    background-color: black;
+    margin: auto;
+}

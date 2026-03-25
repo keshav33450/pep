@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>array</title>
+</head>
+<body>
+    <input type="button" value="Click me" onclick="array()">
+    <input type="button" value="Push" onclick="push()">
+    <input type="button" value="Pop" onclick="pop()">
+    <input type="button" value="Unshift" onclick="unshift()">
+    <input type="button" value="Shift" onclick="shift()">
+    <input type="button" value="Concat" onclick="concat()">
+    <input type="button" value="Find" onclick="find()">
+    <input type="button" value="Problem" onclick="problem()">
+    <input type="button" value="Problem 2" onclick="problem2()">
+    <input type="button" value="Image" onclick="image()">
+    
+</body>
+<script>
+    function array() {
+        let arr = [1, 2, 3, 4, 5];
+        for (let i = 0; i < arr.length; i++) {
+            document.write(arr[i] + "<br>");
+        }
+    }
+    function push() {
+        let arr = [1, 2, 3, 4, 5];
+        arr.push(6);
+        document.write(arr);
+    }
+    function pop() {
+        let arr = [1, 2, 3, 4, 5];
+        arr.pop();
+        document.write(arr);
+    }
+    function unshift() {
+        let arr = [1, 2, 3, 4, 5];
+        arr.unshift(0);
+        document.write(arr);
+    }
+    function shift() {
+        let arr = [1, 2, 3, 4, 5];
+        arr.shift(1);
+        document.write(arr);
+    }
+    function concat() {
+        let arr1 = [1, 2, 3];
+        let arr2 = [4, 5, 6];
+        let arr3 = arr1.concat(arr2);
+        document.write(arr3);
+    }
+    function find() {
+        let arr = [1, 2, 3, 4, 5];
+        let result = arr.find(element => element > 3);
+        document.write(result);
+    }
+    function problem(){
+        let arr =[1, 2, 3, 4, 5];
+        for(let i=0; i<arr.length;i++){
+            for(let j=0; j<arr.length;j++){
+                if(arr[i]+arr[j] == 5 && i<j){
+                    document.write("(" + arr[i] + ", " + arr[j] + ")" + "<br>");
+                }
+            }
+        }
+    }
+    function problem2(){
+       let arr ={name : "John", age : 30, city : "New York"};
+       document.write(arr.name);
+       arr.age=25;
+       document.write(arr["age"]);
+       document.write("hello" + this.name);
+    }
+    function image(){
+        let arr ={img1 : "https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aW1hZ2V8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=500&q=60",
+           img2 : "https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aW1hZ2V8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=500&q=60",
+           img3 : "https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aW1hZ2V8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=500&q=60",
+           img4 : "https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aW1hZ2V8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=500&q=60",
+           img5 : "https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aW1hZ2V8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=500&q=60"
+        }
+        document.write("<img src='" + arr.img1 + "'>");
+        document.write("<img src='" + arr.img2 + "'>");
+        document.write("<img src='" + arr.img3 + "'>");
+        document.write("<img src='" + arr.img4 + "'>");
+        document.write("<img src='" + arr.img5 + "'>");
+
+    
+    }
+</script>
+</html>

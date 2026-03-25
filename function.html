@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Cart</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f3f3f3;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #131921;
+        }
+
+        .container {
+            background: white;
+            padding: 20px;
+            width: 300px;
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 95%;
+            padding: 10px;
+            margin: 5px 0;
+            border: none;
+            border-radius: 5px;
+            background-color: #ffd814;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #f7ca00;
+        }
+
+        #cart-list {
+            margin-top: 15px;
+            font-size: 18px;
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>AMAZON SHOPPING CART</h1>
+
+<div class="container">
+    <input type="text" id="item" placeholder="Enter Item">
+    <input type="number" id="price" placeholder="Enter Price">
+
+    <button onclick="additem()">Add to Cart</button>
+    <button onclick="showCart()">Show Cart</button>
+    <button onclick="total()">Total</button>
+    <button onclick="clearCart()">Clear Cart</button>
+
+    <div id="cart-list"></div>
+</div>
+
+<script>
+    var cart = [];
+
+    function additem(){
+        var item = document.getElementById("item").value;
+        var price = document.getElementById("price").value;
+
+        if (item !== "" && price !== "") {
+            cart.push({item: item, price: price});
+            document.getElementById("item").value = "";
+            document.getElementById("price").value = "";
+            alert("Item added!");
+        } else {
+            alert("Enter item and price!");
+        }
+    }
+
+    function showCart(){
+        let box = document.getElementById("cart-list");
+        box.innerHTML = "";
+
+        if (cart.length === 0) {
+            box.innerHTML = "Cart is empty.";
+            return;
+        }
+
+        for(let i=0;i<cart.length;i++){
+            box.innerHTML += cart[i].item + " - ₹" + cart[i].price + "<br>";
+        }
+    }
+
+    function total(){
+        let total = 0;
+        for (let i=0;i<cart.length;i++){
+            total += parseInt(cart[i].price);
+        }
+        document.getElementById("cart-list").innerHTML += "<br><b>Total: ₹" + total + "</b>";
+    }
+
+    function clearCart(){
+        cart = [];
+        document.getElementById("cart-list").innerHTML = "Cart is empty.";
+    }
+</script>
+
+</body>
+</html>
